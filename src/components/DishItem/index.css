@@ -1,0 +1,69 @@
+.dish-item {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 10px 0;
+}
+
+.dish-left {
+  width: 70%;
+}
+
+.calories {
+  color: orange;
+}
+
+.counter {
+  display: inline-flex;
+  background: green;
+  border-radius: 20px;
+  align-items: center;
+}
+
+.counter button {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+}
+
+.counter span {
+  color: white;
+}
+
+.not-available {
+  color: red;
+}
+
+.custom {
+  color: blue;
+}
+
+.dish-right img {
+  width: 100px;
+  border-radius: 8px;
+}
+
+/* veg icon */
+.veg-box {
+  border: 1px solid green;
+  width: 18px;
+  height: 18px;
+}
+
+.veg-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin: auto;
+  margin-top: 3px;
+}
+
+.veg {
+  background: green;
+}
+
+.non-veg {
+  background: red;
+}

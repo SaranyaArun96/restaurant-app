@@ -1,0 +1,21 @@
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabs li {
+  list-style: none;
+}
+
+.tab-btn {
+  border: none;
+  background: transparent;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  color: red;
+  border-bottom: 2px solid red;
+}

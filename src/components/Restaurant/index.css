@@ -1,0 +1,16 @@
+.restaurant-container {
+  max-width: 900px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.dish-list {
+  list-style: none;
+  padding: 0;
+}
+
+.loader {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 18px;
+}
